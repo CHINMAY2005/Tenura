@@ -1,0 +1,9 @@
+fastapi==0.168.1
+uvicorn==0.58.0
+httpx==0.29.0
+python-multipart==0.0.34
+pillow==13.0.0
+qrcode==8.3
+PyJWT==2.15.1
+python-dotenv==1.2.4
+pytest==9.2.0

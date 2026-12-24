@@ -1,0 +1,19 @@
+[project]
+name = "tenura"
+version = "0.1.0"
+description = "Tenura — Multi-house tenant, rent payment, identity, dependent, and complaint management platform."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.168.1",
+  "uvicorn==0.58.0",
+  "httpx==0.29.0",
+  "python-multipart==0.0.34",
+  "pillow==13.0.0",
+  "qrcode==8.3",
+  "PyJWT==2.15.1",
+  "python-dotenv==1.2.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
